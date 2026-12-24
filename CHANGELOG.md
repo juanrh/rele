@@ -1,5 +1,28 @@
 # Changelog
 
+## [1.17.3](https://github.com/juanrh/rele/compare/v1.17.2...v1.17.3) (2026-12-24)
+
+
+### Bug Fixes
+
+* emit the connection-check error log instead of losing it ([#330](https://github.com/juanrh/rele/issues/330)) ([ab50375](https://github.com/juanrh/rele/commit/ab50375ab3e455e392e5e9d514e2fd1326687487))
+* let an explicit settings path win over autodiscovery ([#354](https://github.com/juanrh/rele/issues/354)) ([707b025](https://github.com/juanrh/rele/commit/707b025c788af58e1dc52e90288e0fc069a5c200))
+* name individual code owners instead of a private team ([#350](https://github.com/juanrh/rele/issues/350)) ([ead306a](https://github.com/juanrh/rele/commit/ead306a6484facb6dc51d0086ad2ee97c1cbff45))
+* name the correct hook in the deprecation warning ([#344](https://github.com/juanrh/rele/issues/344)) ([8f0c0cd](https://github.com/juanrh/rele/commit/8f0c0cd573d901756971f1bb5b4ebb2565d5ea5e)), closes [#340](https://github.com/juanrh/rele/issues/340)
+* publish() reports the wrong error when settings has no RELE dict ([#343](https://github.com/juanrh/rele/issues/343)) ([e1c0446](https://github.com/juanrh/rele/commit/e1c044680ac34902f6843a59b501e217b9084493)), closes [#341](https://github.com/juanrh/rele/issues/341)
+* reject negative backoffs in RetryPolicy ([#356](https://github.com/juanrh/rele/issues/356)) ([9d3ed28](https://github.com/juanrh/rele/commit/9d3ed28ae11600c99d0949384106f31f454dbb01))
+* return None from gc_project_id when credentials have no project ([#342](https://github.com/juanrh/rele/issues/342)) ([5c4012d](https://github.com/juanrh/rele/commit/5c4012d345fda10d3b5804e53dcf34c233de8225))
+* Subscriber still passed real credentials when using the Pub/Sub emulator ([#357](https://github.com/juanrh/rele/issues/357)) ([7fc1b75](https://github.com/juanrh/rele/commit/7fc1b75b6e8a508cca639b121d87754971f5a4e6))
+
+
+### Documentation
+
+* add AI-ready context files (CLAUDE.md + docs/ai) ([#321](https://github.com/juanrh/rele/issues/321)) ([47658d5](https://github.com/juanrh/rele/commit/47658d50b75f71899aca1fa3df91a11e96cf8667))
+* credit Aryan Singh K. in AUTHORS.md ([#358](https://github.com/juanrh/rele/issues/358)) ([d2a9b94](https://github.com/juanrh/rele/commit/d2a9b94a8870bbec5b55ef704b21f7747ce382c5))
+* credit Rajeev Nandan in AUTHORS.md ([#348](https://github.com/juanrh/rele/issues/348)) ([50e3a6e](https://github.com/juanrh/rele/commit/50e3a6ee33d79c9575a7211eaa3eaf9427448ef4))
+* document the release-please pre-release trap ([#328](https://github.com/juanrh/rele/issues/328)) ([e5e3207](https://github.com/juanrh/rele/commit/e5e3207adb96c9a8da3eb8b5407da8b7d21b928e))
+* refresh stale documentation ([#322](https://github.com/juanrh/rele/issues/322)) ([d965c7f](https://github.com/juanrh/rele/commit/d965c7f8347afd8016d0a8f71752baee7ad8f85e))
+
 ## [1.17.2](https://github.com/mercadona/rele/compare/v1.17.1...v1.17.2) (2026-08-07)
 
 
